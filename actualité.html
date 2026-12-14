@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIATA - Actualités &amp; Conseils Automobile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">
+      <svg viewBox="0 0 60 28" width="54" height="26" fill="none" stroke="#1b5e20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c0-4 3-6 7-7l7-6c3-2 14-2 18 0l8 6c4 1 7 3 7 7"/><circle cx="16" cy="22" r="3"/><circle cx="44" cy="22" r="3"/></svg>
+      <span>NIATA</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="actualites.html" class="active">Actualités</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <a href="index.html#estimation" class="btn btn-nav">Estimer mon véhicule</a>
+  </nav>
+
+  <!-- HERO -->
+  <header class="news-hero">
+    <div class="news-hero-inner">
+      <div class="news-hero-text">
+        <h1>Nos Actualités &amp; Conseils Automobile</h1>
+        <p>Plongez au cœur de l’innovation, des tendances et des astuces pour une expérience automobile inégalée.</p>
+        <div class="news-hero-btns">
+          <a href="#actualites" class="btn btn-green">Explorez nos articles <span>&rarr;</span></a>
+          <a href="#conseils" class="btn btn-outline-maroon">Nos Conseils</a>
+        </div>
+      </div>
+      <img class="news-hero-car" src="images/voiture-rouge-hero.png" alt="Voiture rouge">
+    </div>
+  </header>
+
+  <!-- ACTUALITES -->
+  <section class="news-section" id="actualites">
+    <h2 class="title-green">Découvrez nos Actualités</h2>
+    <p class="subtitle">Explorez nos articles les plus récents, classés par catégorie pour une navigation facile.</p>
+
+    <div class="filters">
+      <button class="pill active" data-cat="all">Tous</button>
+      <button class="pill" data-cat="electrique">Électrique</button>
+      <button class="pill" data-cat="classique">Classique</button>
+      <button class="pill" data-cat="conseils">Conseils</button>
+      <button class="pill" data-cat="innovation">Innovation</button>
+    </div>
+
+    <div class="news-grid">
+      <article class="news-card" data-cat="electrique">
+        <div class="thumb"><img src="images/news1.png" alt=""></div>
+        <div class="body">
+          <h4>L'avenir des véhicules électriques</h4>
+          <div class="date">15 Juillet 2024</div>
+          <p>Explorez les dernières avancées en matière de technologie des véhicules électriques et leur impact sur l'environnement.</p>
+          <a href="#" class="more">Lire la suite <span>&rarr;</span></a>
+        </div>
+      </article>
+      <article class="news-card" data-cat="classique">
+        <div class="thumb"><img src="images/news2.png" alt=""></div>
+        <div class="body">
+          <h4>Restaurer une voiture classique</h4>
+          <div class="date">10 Juillet 2024</div>
+          <p>Découvrez les étapes clés et les défis de la restauration de voitures anciennes pour leur redonner vie.</p>
+          <a href="#" class="more">Lire la suite <span>&rarr;</span></a>
+        </div>
+      </article>
+      <article class="news-card" data-cat="innovation">
+        <div class="thumb"><img src="images/news3.png" alt=""></div>
+        <div class="body">
+          <h4>La conduite autonome : mythe ou réalité ?</h4>
+          <div class="date">05 Juillet 2024</div>
+          <p>Analyse des progrès et des défis de la technologie de conduite autonome, et ce qu'elle signifie pour l'avenir.</p>
+          <a href="#" class="more">Lire la suite <span>&rarr;</span></a>
+        </div>
+      </article>
+      <article class="news-card" data-cat="conseils">
+        <div class="thumb"><img src="images/news4.png" alt=""></div>
+        <div class="body">
+          <h4>Conseils d'entretien pour votre voiture</h4>
+          <div class="date">01 Juillet 2024</div>
+          <p>Des astuces simples pour maintenir votre véhicule en parfait état et prolonger sa durée de vie.</p>
+          <a href="#" class="more">Lire la suite <span>&rarr;</span></a>
+        </div>
+      </article>
+
+      <article class="news-card" data-cat="electrique">
+        <div class="thumb"><img src="images/news5.png" alt=""></div>
+        <div class="body">
+          <h4>Les innovations des batteries EV</h4>
+          <div class="date">28 Juin 2024</div>
+          <p>Un aperçu des dernières percées dans la technologie des batteries pour véhicules électriques.</p>
+          <a href="#" class="more">Lire la suite <span>&rarr;</span></a>
+        </div>
+      </article>
+      <article class="news-card" data-cat="classique">
+        <div class="thumb"><img src="images/news6.png" alt=""></div>
+        <div class="body">
+          <h4>L'histoire des voitures de sport</h4>
+          <div class="date">28 Juin 2024</div>
+          <p>Plongez dans l'évolution des voitures de sport, de leurs débuts à nos jours, symboles de vitesse et de luxe.</p>
+          <a href="#" class="more">Lire la suite <span>&rarr;</span></a>
+        </div>
+      </article>
+      <article class="news-card" data-cat="conseils">
+        <div class="thumb"><img src="images/news7.png" alt=""></div>
+        <div class="body">
+          <h4>Comment bien choisir ses pneus ?</h4>
+          <div class="date">28 Juin 2024</div>
+          <p>Un guide essentiel pour sélectionner les pneus adaptés à votre véhicule et aux conditions de route.</p>
+          <a href="#" class="more">Lire la suite <span>&rarr;</span></a>
+        </div>
+      </article>
+      <article class="news-card" data-cat="innovation">
+        <div class="thumb"><img src="images/news8.png" alt=""></div>
+        <div class="body">
+          <h4>La connectivité dans l'automobile</h4>
+          <div class="date">28 Juin 2024</div>
+          <p>Découvrez comment les technologies connectées transforment l'expérience de conduite.</p>
+          <a href="#" class="more">Lire la suite <span>&rarr;</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CONSEILS PRATIQUES -->
+  <section class="tips" id="conseils">
+    <h2 class="title-green">Conseils Pratiques</h2>
+    <p class="subtitle">Améliorez votre expérience de conduite et l'entretien de votre véhicule avec nos guides experts.</p>
+    <div class="tips-grid">
+      <div class="tip">
+        <svg viewBox="0 0 48 48"><path d="M6 32v-6c0-3 2-5 5-6l5-8c1-2 3-3 5-3h10c2 0 4 1 5 3l5 8c3 1 5 3 5 6v6h-4"/><path d="M6 32h4M36 32H16"/><circle cx="13" cy="34" r="4"/><circle cx="35" cy="34" r="4"/></svg>
+        <h4>Choisir sa voiture</h4>
+        <p>Guide complet pour vous aider à trouver le véhicule parfait selon vos besoins et votre budget.</p>
+      </div>
+      <div class="tip">
+        <svg viewBox="0 0 48 48"><path d="M30 8a10 10 0 0 0-9 14L8 35a4 4 0 0 0 5 5l13-13a10 10 0 0 0 14-9l-6 6-6-2-2-6z"/></svg>
+        <h4>Entretien &amp; Réparations</h4>
+        <p>Des astuces essentielles pour maintenir votre véhicule en parfait état et éviter les pannes.</p>
+      </div>
+      <div class="tip">
+        <svg viewBox="0 0 48 48"><path d="M20 10c1 9 4 12 13 13-9 1-12 4-13 13-1-9-4-12-13-13 9-1 12-4 13-13z"/><path d="M36 6v8M32 10h8"/></svg>
+        <h4>Optimiser sa consommation</h4>
+        <p>Découvrez des méthodes efficaces pour réduire votre consommation de carburant et faire des économies.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOIX D'EXPERTS -->
+  <section class="experts">
+    <h2>Voix d'Experts</h2>
+    <p>Écoutez les perspectives et les conseils de professionnels reconnus de l'industrie automobile.</p>
+    <div class="experts-grid">
+      <div class="expert">
+        <img class="photo" src="images/expert1.jpg" alt="Madme Diallo">
+        <h4>Madme Diallo</h4>
+        <div class="role">Ingénieur Automobile Senior</div>
+        <p class="quote">"L'innovation est le moteur de notre industrie. Nous nous engageons à créer des véhicules plus intelligents, plus sûrs et plus respectueux de l'environnement."</p>
+      </div>
+      <div class="expert">
+        <img class="photo" src="images/expert2.jpg" alt="Ousseynou Gueye">
+        <h4>Ousseynou&nbsp; Gueye</h4>
+        <div class="role">Designer Automobile Principal</div>
+        <p class="quote">"Le design automobile est une fusion d'art et d'ingénierie. Chaque ligne doit raconter une histoire et améliorer l'expérience de conduite."</p>
+      </div>
+      <div class="expert">
+        <img class="photo" src="images/expert3.jpg" alt="Fatima Thiam">
+        <h4>Fatima Thiam</h4>
+        <div class="role">Mécanicien Expert Certifié</div>
+        <p class="quote">"Un entretien préventif est la meilleure assurance pour la longévité de votre véhicule. La sécurité commence par une mécanique irréprochable."</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="container newsletter-wrap">
+      <div class="newsletter-text">
+        <h2>Abonnez-vous maintenant à<br>notre newsletter</h2>
+        <p>Obtenez des conseils exclusifs d’experts sur les voitures, les tendances du marché et les meilleures offres directement dans votre boîte mail.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="Votre adresse mail">
+          <button class="btn btn-green">S’inscrire</button>
+        </div>
+        <small>Lors de l’inscription, vous acceptez les <a href="#">conditions générales</a> ainsi que la <a href="#">déclaration de confidentialité</a>.</small>
+      </div>
+      <img src="images/audi-gris.png" alt="Voiture grise">
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-cols">
+      <div>
+        <h5>À propos de NIATA</h5>
+        <a href="#">Qui sommes-nous ?</a>
+        <a href="#">Nos offres d’emploi</a>
+        <a href="#">Pub NIATA</a>
+        <a href="#">Devenir annonceur pub</a>
+        <a href="#">Devenir partenaire pro</a>
+      </div>
+      <div>
+        <h5>Contacts</h5>
+        <a href="#">niata@niata.sn</a>
+        <a href="#">+221 77 277 00 00</a>
+      </div>
+      <div>
+        <h5>Suivez-<br>nous</h5>
+        <div class="socials"><a href="#">f</a><a href="#">◎</a><a href="#">in</a><a href="#">✕</a></div>
+      </div>
+      <div>
+        <h5>Informations<br>légales</h5>
+        <a href="#">Conditions générales</a>
+        <a href="#">Mentions légales</a>
+        <a href="#">Informations sur le classement</a>
+        <a href="#">Politique et confidentialité</a>
+        <a href="#">Charte cookies</a>
+      </div>
+      <div>
+        <h5>Télécharger<br>l’application</h5>
+        <a href="#" class="store"><i></i>Google Play</a>
+        <a href="#" class="store"><i></i>App Store</a>
+      </div>
+    </div>
+    <hr class="footer-line">
+    <p class="copyright">© 2025 DEFAR Scl. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

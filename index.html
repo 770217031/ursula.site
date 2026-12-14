@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NIATA - Estimation de véhicules d'occasion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">
+      <svg viewBox="0 0 60 28" width="54" height="26" fill="none" stroke="#1b5e20" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c0-4 3-6 7-7l7-6c3-2 14-2 18 0l8 6c4 1 7 3 7 7"/><circle cx="16" cy="22" r="3"/><circle cx="44" cy="22" r="3"/></svg>
+      <span>NIATA</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Accueil</a></li>
+      <li><a href="actualites.html">Actualités</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#estimation" class="btn btn-nav">Estimer mon véhicule</a>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Découvrez gratuitement la valeur<br>réelle de votre voiture</h1>
+      <p>Simple. Rapide. Gratuit. En quelques clics.</p>
+      <div class="hero-buttons">
+        <a href="#estimation" class="btn btn-green">Estimer mon véhicule <span>&rarr;</span></a>
+        <a href="#contact" class="btn btn-outline-red">Contactez-nous</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ESTIMATIONS TYPES -->
+  <section class="estimations" id="estimation">
+    <h2 class="title-green">Découvrez nos estimations types</h2>
+    <p class="subtitle">Explorez des exemples de véhicules et leurs valeurs estimées par Niata, pour vous<br>donner une idée de la précision de notre service.</p>
+
+    <div class="container estimation-wrap">
+      <form class="estimation-form" onsubmit="return false;">
+        <div class="form-grid">
+          <select><option>Marque : Toutes les</option><option>BMW</option><option>Ford</option><option>Nissan</option><option>Toyota</option></select>
+          <input type="text" placeholder="Modèle :">
+          <input type="text" placeholder="Année :">
+          <input type="text" placeholder="Kilométrage :">
+          <select><option>Boîte de vitesse : Manuelle</option><option>Automatique</option></select>
+          <select><option>Type de carburant : Essence</option><option>Diesel</option><option>Hybride</option><option>Électrique</option></select>
+        </div>
+        <button class="btn btn-green btn-full" type="submit">Valider <span>&rarr;</span></button>
+      </form>
+      <div class="estimation-car">
+        <img src="images/suv-noir.png" alt="SUV noir">
+      </div>
+    </div>
+
+    <div class="container car-row">
+      <div class="car-item"><img src="images/car-vert.png" alt="SUV Familial"><span>SUV Familial</span></div>
+      <div class="car-item"><img src="images/car-gris.png" alt="Berline Compacte"><span>Berline Compacte</span></div>
+      <div class="car-item"><img src="images/car-rouge.png" alt="Citadine Économique"><span>SCitadine Économique</span></div>
+      <div class="car-item"><img src="images/car-blanche.png" alt="SUV Familial"><span>SUV Familial</span></div>
+    </div>
+  </section>
+
+  <!-- A PROPOS -->
+  <section class="about">
+    <div class="container about-wrap">
+      <div class="about-text">
+        <h2>Niata, la première Côte Sénégalaise<br>pour véhicules d’occasion</h2>
+        <ul class="checklist">
+          <li>Estimation gratuite et instantanée</li>
+          <li>Plusieurs milliers de données exploitées</li>
+          <li>Mise à jour régulière selon les évolutions du marché</li>
+          <li>Cote calculée avec intelligence artificielle</li>
+        </ul>
+      </div>
+      <div class="about-card">
+        <div class="about-card-text">
+          <h3>Vous ne trouvez pas votre modèle ?</h3>
+          <p>Faites une demande personnalisée</p>
+          <a href="#contact" class="btn-mini">Contactez-nous</a>
+        </div>
+        <img src="images/voiture-blanche.png" alt="Voiture blanche">
+      </div>
+    </div>
+
+    <div class="container cards-row">
+      <article class="card">
+        <img src="images/hybrid.jpg" alt="Hybrid Buying Guide">
+        <h4>Hybrid Buying Guide</h4>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum</p>
+      </article>
+      <article class="card">
+        <img src="images/suv.jpg" alt="SUV Buying Guide">
+        <h4>SUV Buying Guide</h4>
+        <p>Lorem Ipsum is simply dummy text of the print</p>
+      </article>
+      <article class="card">
+        <img src="images/truck.jpg" alt="Truck Buying Guide">
+        <h4>Truck Buying Guide</h4>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum</p>
+      </article>
+      <article class="card">
+        <img src="images/truck.jpg" alt="Truck Buying Guide">
+        <h4>Truck Buying Guide</h4>
+        <p>How much Truck do you need? Shop trucks with confidence.</p>
+      </article>
+      <article class="card">
+        <img src="images/truck.jpg" alt="Truck Buying Guide">
+        <h4>Truck Buying Guide</h4>
+        <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- MARQUES -->
+  <section class="brands">
+    <h2 class="title-green">Nos Marques Partenaires</h2>
+    <p class="subtitle">Explorez des exemples de véhicules et leurs valeurs estimées par Niata, pour vous<br>donner une idée de la précision de notre service.</p>
+    <div class="container brands-row">
+      <div class="brand"><img src="images/bmw.png" alt="BMW"></div>
+      <div class="brand"><img src="images/ford.png" alt="Ford"></div>
+      <div class="brand"><img src="images/nissan.png" alt="Nissan"></div>
+      <div class="brand"><img src="images/toyota.png" alt="Toyota"></div>
+      <div class="brand"><img src="images/mercedes.png" alt="Mercedes-Benz"></div>
+      <div class="brand"><img src="images/peugeot.png" alt="Peugeot"></div>
+      <div class="brand"><img src="images/nissan-2.png" alt="Nissan"></div>
+      <div class="brand"><img src="images/nissan.png" alt="Nissan"></div>
+    </div>
+  </section>
+
+  <!-- AVIS -->
+  <section class="reviews">
+    <h2 class="title-green upper">VOS AVIS NOUS IMPORTENT</h2>
+    <p class="subtitle">Explorez des exemples de véhicules et leurs valeurs estimées par Niata, pour vous<br>donner une idée de la précision de notre service.</p>
+    <div class="container reviews-row">
+      <div class="review">
+        <img class="avatar" src="images/avatar1.jpg" alt="Mame Moussa Ndoye">
+        <h4>Mame Moussa Ndoye</h4>
+        <span>Informatique</span>
+        <p>« Je suis vraiment impressionné par la précision de l’estimation fournie par ce site. C’est un outil indispensable pour quiconque souhaite vendre ou acheter un véhicule d’occasion au Sénégal. »</p>
+      </div>
+      <div class="review">
+        <img class="avatar" src="images/avatar2.jpg" alt="Yande Diagne">
+        <h4>Yande Diagne</h4>
+        <span>Comptable</span>
+        <p>« Je recommande fortement ce site à tous ceux qui veulent une estimation réaliste de la valeur de leur véhicule. L’interface est simple et intuitive, et les résultats sont fiables. »</p>
+      </div>
+      <div class="review">
+        <img class="avatar" src="images/avatar3.jpg" alt="Alpha Ibrahima Sow">
+        <h4>Alpha Ibrahima Sow</h4>
+        <span>Informatique</span>
+        <p>« Ce site m’a fait gagner un temps précieux ! Plus besoin de chercher partout pour avoir un prix de mon véhicule. Tout est là, en quelques clics. »</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <h2 class="title-green">Questions Fréquentes</h2>
+    <div class="faq-list">
+      <div class="faq-item"><button class="faq-q">Qu’est-ce que NIATA ?<span class="chev"></span></button><div class="faq-a">NIATA est une plateforme d’estimation gratuite de la valeur des véhicules d’occasion au Sénégal.</div></div>
+      <div class="faq-item"><button class="faq-q">Pourquoi utiliser NIATA pour acheter sa nouvelle voiture ?<span class="chev"></span></button><div class="faq-a">Pour obtenir une cote fiable, basée sur des milliers de données et mise à jour régulièrement.</div></div>
+      <div class="faq-item"><button class="faq-q">Quels types de voitures puis-je trouver sur NIATA ?<span class="chev"></span></button><div class="faq-a">Citadines, berlines, SUV, pick-up et utilitaires de nombreuses marques.</div></div>
+      <div class="faq-item"><button class="faq-q">Avec quels concessionnaires travaillez-vous ?<span class="chev"></span></button><div class="faq-a">Nous travaillons avec plusieurs concessionnaires partenaires à travers le Sénégal.</div></div>
+      <div class="faq-item"><button class="faq-q">Est-il possible de demander un modèle personnalisé par l’intermédiaire de NIATA ?<span class="chev"></span></button><div class="faq-a">Oui, utilisez le formulaire de contact pour nous faire une demande personnalisée.</div></div>
+      <div class="faq-item"><button class="faq-q">Avez-vous d’autres questions ?<span class="chev"></span></button><div class="faq-a">N’hésitez pas à nous contacter via le formulaire ci-dessous.</div></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <h2>Contactez-nous</h2>
+    <p class="contact-sub">Nous sommes ravis de vous aider !<br>Que ce soit pour une question, un partenariat ou un support, n’hésitez pas à nous joindre.</p>
+    <div class="container contact-wrap">
+      <div class="contact-info">
+        <p>Nous sommes là pour répondre à toutes vos questions. N’hésitez pas à nous contacter via le formulaire ou directement par email et téléphone.</p>
+        <ul>
+          <li><span class="ico">✉</span> niata@niata.sn</li>
+          <li><span class="ico">✆</span> +221 77 277 00 00</li>
+          <li><span class="ico">⌖</span> Dakar, Sénégal</li>
+        </ul>
+      </div>
+      <form class="contact-form" onsubmit="return false;">
+        <div class="row">
+          <input type="text" placeholder="Prénom">
+          <input type="text" placeholder="Nom">
+        </div>
+        <input type="text" placeholder="Sujet">
+        <input type="email" placeholder="Email">
+        <textarea placeholder="Message" rows="6"></textarea>
+        <button class="btn btn-green btn-full" type="submit">Envoyer</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="container newsletter-wrap">
+      <div class="newsletter-text">
+        <h2>Abonnez-vous maintenant à<br>notre newsletter</h2>
+        <p>Obtenez des conseils exclusifs d’experts sur les voitures, les tendances du marché et les meilleures offres directement dans votre boîte mail.</p>
+        <div class="newsletter-form">
+          <input type="email" placeholder="Votre adresse mail">
+          <button class="btn btn-green">S’inscrire</button>
+        </div>
+        <small>Lors de l’inscription, vous acceptez les <a href="#">conditions générales</a> ainsi que la <a href="#">déclaration de confidentialité</a>.</small>
+      </div>
+      <img src="images/audi-gris.png" alt="Voiture grise">
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-cols">
+      <div>
+        <h5>À propos de NIATA</h5>
+        <a href="#">Qui sommes-nous ?</a>
+        <a href="#">Nos offres d’emploi</a>
+        <a href="#">Pub NIATA</a>
+        <a href="#">Devenir annonceur pub</a>
+        <a href="#">Devenir partenaire pro</a>
+      </div>
+      <div>
+        <h5>Contacts</h5>
+        <a href="#">niata@niata.sn</a>
+        <a href="#">+221 77 277 00 00</a>
+      </div>
+      <div>
+        <h5>Suivez-<br>nous</h5>
+        <div class="socials"><a href="#">f</a><a href="#">◎</a><a href="#">in</a><a href="#">✕</a></div>
+      </div>
+      <div>
+        <h5>Informations<br>légales</h5>
+        <a href="#">Conditions générales</a>
+        <a href="#">Mentions légales</a>
+        <a href="#">Informations sur le classement</a>
+        <a href="#">Politique et confidentialité</a>
+        <a href="#">Charte cookies</a>
+      </div>
+      <div>
+        <h5>Télécharger<br>l’application</h5>
+        <a href="#" class="store"><i></i>Google Play</a>
+        <a href="#" class="store"><i></i>App Store</a>
+      </div>
+    </div>
+    <p class="copyright">© 2025 DEFAR Scl. Tous droits réservés.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
